@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise - Vickieee 💖</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Sans+MS:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="sky-background">
+        <div class="clouds-container">
+            <div class="cloud cloud1"></div>
+            <div class="cloud cloud2"></div>
+            <div class="cloud cloud3"></div>
+            <div class="cloud cloud4"></div>
+            <div class="cloud cloud5"></div>
+        </div>
+        <div class="sparkles-container">
+            <div class="sparkle sparkle1"></div>
+            <div class="sparkle sparkle2"></div>
+            <div class="sparkle sparkle3"></div>
+            <div class="sparkle sparkle4"></div>
+            <div class="sparkle sparkle5"></div>
+            <div class="sparkle sparkle6"></div>
+            <div class="sparkle sparkle7"></div>
+            <div class="sparkle sparkle8"></div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-container">
+        <!-- Birthday Heading -->
+        <div class="birthday-heading">
+            <h1 class="birthday-title">🎉 Happiest Birthday Vickieee 💖</h1>
+        </div>
+
+        <!-- Unlock Section (Phone Lock Screen Style) -->
+        <div class="unlock-section">
+            <div class="lock-container">
+                <div class="riddle-text">Aii Nama love sona date podu</div>
+                
+                <div class="input-container">
+                    <input type="text" 
+                           id="birthday-input" 
+                           class="birthday-input" 
+                           placeholder="dd/month/yyyy"
+                           maxlength="12"
+                           autocomplete="off">
+                </div>
+                
+                <button id="unlock-btn" class="unlock-button">🔓 Unlock</button>
+                
+                <div id="error-message" class="error-message"></div>
+            </div>
+        </div>
+
+        <!-- Success Message (Hidden by default) -->
+        <div id="success-message" class="success-message hidden">
+            <div class="success-content">
+                <h2>🎁 Surprise Unlocked!</h2>
+                <p>Welcome to your magical birthday adventure!</p>
+                <button id="continue-btn" class="continue-button">Continue Journey →</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Journey Pages -->
+    <div id="page-1" class="page journey-page hidden">
+        <div class="page-content">
+            <h2 class="page-title">Our first memory 💫</h2>
+            <div class="photo-placeholder">
+                <img src="images/1st.jpg" alt="Our First Memory" class="page-image">
+            </div>
+            <p class="page-text">
+                Aii, our journey began on 23rd July 2025 at 3:31 PM, and from that very moment I knew—I wanted to be yours for a lifetime. No matter what comes our way, my heart has already chosen you, and it always will.
+
+Just two days later, on 25th July 2025, we had our first meeting, and it became the most unforgettable moment of my life. When I looked at you, I didn’t just see a person—I saw my husband, my future, my forever. I thought I would be shy, but you swept that away with your charm. Your smile, your eyes—they still live in mine, shining just as brightly as that day.
+
+Everything about that moment felt magical—the drive we shared, the way our hands fit so perfectly together, the endless conversations, and then the gentle rain blessing us. It was as if the universe itself had decided that we were destined to be one.
+
+From that day, I stopped doubting and truly believed—manifestations do come true. Because you, my love, are the most beautiful one I have ever received.
+            </p>
+            <button class="next-button" data-next="page-2">Next →</button>
+        </div>
+    </div>
+
+    <div id="page-2" class="page journey-page hidden">
+        <div class="page-content">
+            <h2 class="page-title">When My Love Touched God’s Feet🌙</h2>
+            <div class="photo-placeholder">
+                <img src="images/2nd.jpg" alt="Our Shared Dreams" class="page-image">
+            </div>
+            <p class="page-text">
+                26th July 2025 – The Day I Showed You to My God!<br> I have always asked my Murugar whenever I wanted something, and I would pray endlessly with faith, believing that He always fulfills my wishes when the time is right. But with you, it was different—without any prayers, you became mine. That day, I realized that Murugar doesn’t just give what we ask for—He gives us what our heart truly needs, at the perfect time.
+            </p>
+            <button class="next-button" data-next="page-3">Next →</button>
+        </div>
+    </div>
+
+    <div id="page-3" class="page journey-page hidden">
+        <div class="page-content">
+            <h2 class="page-title">When Irritations Turned into Memories 😄</h2>
+            <div class="photo-placeholder">
+                <img src="images/3rd.jpg" alt="My Love for You" class="page-image">
+            </div>
+            <p class="page-text">
+                28th July 2025 – 29th July 2025
+
+                Our first long trip to Rameshwaram wasn’t what we imagined—everything turned out the opposite. We couldn’t talk freely, we couldn’t hold hands, and it felt so hard to be near yet not truly together. Still, those few minutes when we sat side by side meant the world to me. I wished that moment would last forever—with you, night drives, my favorite songs, and endless talks.
+                
+                Even with all the disturbances and irritations, I realized one thing—waiting makes love feel even more special than getting it easily. And that trip, imperfect as it was, gave me memories I’ll cherish forever.
+            </p>
+            <button class="next-button" data-next="page-4">Next →</button>
+        </div>
+    </div>
+
+    <div id="page-4" class="page journey-page hidden">
+        <div class="page-content">
+            <h2 class="page-title">The Day Your Heart Answered Mine✨</h2>
+            <div class="photo-placeholder">
+                <img src="images/4th.jpg" alt="The Magic You Bring" class="page-image">
+            </div>
+            <p class="page-text">
+                entha 3 content munadi eluthanae nanu perusu pothum express panathu eppa en tone ku varen kelu  08/August/2025 ethu nama annaiku meet panom niyabakam iruka nee possessive kovam aanathu inum en kanu kula iruku athu heheh epdi thuluna nee enaku epa ninaichalum siripu than varuthu hehe  anaiku nama evalo pesuom la loda loda loda nu rendu perum car edukarom sapda polam nu aprm nipati pesarom laa epdi panom last ponom oru bakery en fav puffs,tea aprm nee sema combination laaaaaaaaaaa solu da nee epa ...
+            </p>
+            <button class="next-button" data-next="page-5">Next →</button>
+        </div>
+    </div>
+
+    <div id="page-5" class="page journey-page hidden">
+        <div class="page-content">
+            <h2 class="page-title">Our forever journey Starts😍</h2>
+            <div class="photo-placeholder">
+                <img src="images/5th.jpg" alt="Our Forever Journey" class="page-image">
+            </div>
+            <p class="page-text">
+                Aiii! 12/August/2025 niybakam iruka type pani sola mudiyathu so just close eyes and feel it !.........aprm blush aagatha !
+            </p>
+            <button class="next-button" data-next="final-page">Final Celebration →</button>
+        </div>
+    </div>
+
+    <!-- Final Celebration Page -->
+    <div id="final-page" class="page final-page hidden">
+        <div class="celebration-content">
+            <div class="glowing-heart">
+                <div class="heart-pulse"></div>
+                <div class="heart-glow"></div>
+            </div>
+            <h2 class="celebration-title">Vickiieee, you are my universe, my light, and my forever. Happiest Birthday, my love ✨💌</h2>
+            <p class="celebration-text">
+                May all your dreams manifest into reality, and I'll always be by your side.
+            </p>
+            <div class="closing-message">Forever Yours ❤️</div>
+            <button id="restart-journey" class="restart-button">Start Over</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
